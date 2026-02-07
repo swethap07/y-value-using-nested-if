@@ -1,0 +1,25 @@
+//Swetha ISP
+//nested if
+#include<stdio.h>
+void main()
+{
+    int x,y;
+    printf("enter the value of x and y:");
+    scanf("%d%d",&x,&y);
+    if(x>=0)
+    {
+        if (x==0)
+        {
+            y=0;
+        }
+        else
+        {
+            y=1;
+        }
+    }
+    else
+    {
+        y=-1;
+    }
+    printf("\n%d is y",y);
+}
